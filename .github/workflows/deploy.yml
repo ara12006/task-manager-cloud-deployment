@@ -44,7 +44,7 @@ jobs:
           VITE_STORAGE_KEY: ${{ vars.VITE_STORAGE_KEY || 'task_manager_tasks_v1' }}
 
       - name: Upload build artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
