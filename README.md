@@ -4,8 +4,8 @@ Aplikasi **Task Manager** berbasis React yang mendemonstrasikan **manajemen stat
 client-side** sekaligus **deployment otomatis ke cloud (GitHub Pages)** menggunakan CI/CD —
 proyek untuk Pertemuan 15 mata kuliah Pemrograman Web (Sub-CPMK-3.3).
 
-🔗 **Demo:** `https://<GITHUB_USERNAME>.github.io/task-manager-cloud-deployment/`
-*(ganti `<GITHUB_USERNAME>` sesuai akun GitHub setelah proyek di-deploy)*
+🔗 **Demo:** https://ara12006.github.io/task-manager-cloud-deployment/
+*(aktif setelah GitHub Pages diaktifkan & workflow pertama selesai berjalan — lihat bagian Deployment)*
 
 ---
 
@@ -135,7 +135,7 @@ Pipeline didefinisikan di [.github/workflows/deploy.yml](.github/workflows/deplo
 1. Push proyek ini ke GitHub (lihat bagian di bawah).
 2. Buka repo → **Settings → Pages** → pada **Source**, pilih **GitHub Actions**.
 3. Push/merge ke branch `main` → tab **Actions** akan menjalankan pipeline di atas secara otomatis.
-4. Setelah selesai, aplikasi bisa diakses di `https://<username>.github.io/task-manager-cloud-deployment/`.
+4. Setelah selesai, aplikasi bisa diakses di https://ara12006.github.io/task-manager-cloud-deployment/.
 
 ### Domain Kustom & SSL
 
