@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Pemeliharaan otomatis: cek pembaruan dependensi npm setiap minggu.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Cek juga pembaruan versi action yang dipakai di workflow CI/CD.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
